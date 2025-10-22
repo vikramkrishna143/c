@@ -2,3 +2,8 @@
 - [x] Modify app.js to create portfolio sections: Header, About, Projects, Skills, Contact
 - [x] Update styles.css for modern portfolio design
 - [x] Test the website by opening in browser
+- [x] Link Google Fonts in index.html
+- [x] Enhance styles.css with gradients, animations, better typography, and smooth scrolling
+- [x] Add theme toggle button and placeholder images in app.js
+- [x] Update TODO.md with new tasks
+- [x] Test enhanced website in Google Chrome
