@@ -1,0 +1,4 @@
+- [x] Update index.html to set title to "RAMA Portfolio"
+- [x] Modify app.js to create portfolio sections: Header, About, Projects, Skills, Contact
+- [x] Update styles.css for modern portfolio design
+- [x] Test the website by opening in browser
